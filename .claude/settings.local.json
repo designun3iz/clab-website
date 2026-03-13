@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof -ti:8000 | xargs kill -9 2>/dev/null; cd \"/Users/un3iz/Documents/00_코즈웍스/바이브코딩/2\" && python3 -m http.server 8000)",
+      "Bash(open http://localhost:8000)"
+    ]
+  }
+}

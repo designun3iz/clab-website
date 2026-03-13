@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAMPAIGN - CLAB</title>
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <img src="../images/common/logo.svg" alt="CLAB">
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="campaign.html" class="nav-item active">CAMPAIGN</a>
+        <a href="partner.html" class="nav-item">PARTNER</a>
+        <div class="nav-item">
+          CONTENT
+          <div class="dropdown">
+            <a href="content.html">클랩 매거진</a>
+            <a href="content.html">후기</a>
+            <a href="content.html">뉴스</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-item">ABOUT</a>
+        <a href="clabbiz.html" class="nav-item">CLAB BIZ</a>
+      </nav>
+      <div class="header-right">
+        <a href="#" class="btn-login">로그인</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="메뉴">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="page-hero campaign-hero">
+    <div class="container">
+      <h1 class="page-hero-title">기업들의 캠페인,<br>여러분의 칭찬으로 채워지고 있어요!</h1>
+      <p class="page-hero-desc">기업의 좋은 활동에 박수를 보내고 함께 참여해보세요.</p>
+    </div>
+  </section>
+
+  <!-- Campaign List -->
+  <section class="list-section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-tabs">
+          <button class="filter-tab active">전체</button>
+          <button class="filter-tab">모금</button>
+          <button class="filter-tab">봉사</button>
+          <button class="filter-tab">참여</button>
+          <button class="filter-tab">지원</button>
+          <button class="filter-tab">홍보</button>
+          <button class="filter-tab">후기도착</button>
+        </div>
+        <select class="sort-select">
+          <option>최신순</option>
+          <option>칭찬많은순</option>
+          <option>마감임박순</option>
+          <option>후기도착순</option>
+        </select>
+      </div>
+
+      <div class="campaign-grid">
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #ff6b6b, #ee5a24);">
+            <div class="campaign-card-badge">홍보</div>
+            <div class="campaign-card-partner"><img src="../images/partners/lotte.png" alt="롯데쇼핑"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">롯데쇼핑</div>
+            <div class="campaign-card-title">롯데백화점 글로벌 서포터즈 2기 모집</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 30</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #34495e, #2c3e50);">
+            <div class="campaign-card-badge">지원</div>
+            <div class="campaign-card-partner"><img src="../images/partners/scbank.png" alt="SC제일은행"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">SC제일은행</div>
+            <div class="campaign-card-title">SC제일은행 청년 사업 지원 캠페인</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 825</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">
+            <div class="campaign-card-badge">모금</div>
+            <div class="campaign-card-partner"><img src="../images/partners/bnkbank.png" alt="BNK금융그룹"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">BNK금융그룹</div>
+            <div class="campaign-card-title">재해·재난 긴급 구호키트 캠페인</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 742</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #3498db, #2980b9);">
+            <div class="campaign-card-badge">참여</div>
+            <div class="campaign-card-partner"><img src="../images/partners/citibank.png" alt="한국씨티은행"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">한국씨티은행</div>
+            <div class="campaign-card-title">씨티은행 지역사회 희망나눔 프로젝트</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 25,784</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #f1c40f, #f39c12);">
+            <div class="campaign-card-badge">모금</div>
+            <div class="campaign-card-partner"><img src="../images/partners/kbbank.png" alt="KB국민은행"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">KB국민은행</div>
+            <div class="campaign-card-title">KB국민은행 자선 마라톤 대회</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 1,600</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">
+            <div class="campaign-card-badge">봉사</div>
+            <div class="campaign-card-partner"><img src="../images/partners/nhbank.png" alt="NH농협은행"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">NH농협은행</div>
+            <div class="campaign-card-title">NH농협은행 대학생 봉사단 출범</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 4,675</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">
+            <div class="campaign-card-badge">지원</div>
+            <div class="campaign-card-partner"><img src="../images/partners/ibk.png" alt="IBK기업은행"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">IBK기업은행</div>
+            <div class="campaign-card-title">IBK기업은행 소상공인 금융지원 캠페인</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 1,418</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+            <div class="campaign-card-badge">지원</div>
+            <div class="campaign-card-partner"><img src="../images/partners/eximbank.png" alt="한국수출입은행"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">한국수출입은행</div>
+            <div class="campaign-card-title">한국수출입은행 보청기 지원 사업</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 5,211</div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <div class="campaign-card-img" style="background: linear-gradient(135deg, #1abc9c, #16a085);">
+            <div class="campaign-card-badge">참여</div>
+            <div class="campaign-card-partner"><img src="../images/partners/kbank.png" alt="케이뱅크"></div>
+          </div>
+          <div class="campaign-card-body">
+            <div class="campaign-card-company">케이뱅크</div>
+            <div class="campaign-card-title">케이뱅크 디지털 금융교육 캠페인</div>
+            <div class="campaign-card-clap"><span class="emoji">&#x1F44F;</span> 6,707</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="load-more">
+        <button>더보기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-links">
+          <a href="#">공지사항</a>
+          <a href="#">FAQ</a>
+          <a href="#">제휴문의</a>
+          <a href="#">이용약관</a>
+          <a href="#" class="privacy">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="footer-info">
+        <div class="footer-org">사단법인 임팩트비즈니스재단</div>
+        <div class="footer-detail">
+          고유번호 264-82-00459 | 서울특별시 서초구 서운로 13, 2004<br>
+          TEL 02-6337-0032 | FAX 02-6956-7955 | EMAIL iba@iba.or.kr<br>
+          업무시간: 평일 10:00 - 16:00 (점심시간 12:30 - 14:00)
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 24px;">
+        <div class="footer-copyright">&copy; 2024 Impact Business Foundation. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/chatbot.js"></script>
+</body>
+</html>
